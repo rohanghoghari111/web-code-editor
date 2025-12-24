@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Code Editor</title>
+
+  <!-- Monaco Editor -->
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script>
+
+  <!-- Skulpt for Python -->
+  <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+  <h2>💻 Online Code Editor</h2>
+  <div class="buttons">
+    <button id="theme-toggle">🌙 Theme</button>
+    <button id="run-btn">▶ Run</button>
+  </div>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-lang="html">HTML</button>
+  <button class="tab" data-lang="css">CSS</button>
+  <button class="tab" data-lang="js">JS</button>
+  <button class="tab" data-lang="python">Python</button>
+</div>
+
+<div id="editor-container"></div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Code Editor</title>
+
+  <!-- Monaco Editor -->
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script>
+
+  <!-- Skulpt for Python -->
+  <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+  <h2>💻 Online Code Editor</h2>
+  <div class="buttons">
+    <button id="theme-toggle">🌙 Theme</button>
+    <button id="run-btn">▶ Run</button>
+  </div>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-lang="html">HTML</button>
+  <button class="tab" data-lang="css">CSS</button>
+  <button class="tab" data-lang="js">JS</button>
+  <button class="tab" data-lang="python">Python</button>
+</div>
+
+<div id="editor-container"></div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
